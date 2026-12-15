@@ -1,0 +1,24 @@
+VLAN,Device / interface,Assignment,IP address,Subnet mask,Gateway,Notes
+10,Windows Workstation,DHCP,192.168.10.12,255.255.255.128,192.168.10.1,Observed lease; may change
+10,Ubuntu Client,DHCP,192.168.10.11,255.255.255.128,192.168.10.1,Observed lease; may change
+20,Guest Devices,DHCP,192.168.20.11,255.255.255.192,192.168.20.1,Observed lease; may change
+30,AD / DNS Server,Static,192.168.30.2,255.255.255.224,192.168.30.1,Simulated DNS service; AD not implemented
+30,DHCP Server,Static,192.168.30.3,255.255.255.224,192.168.30.1,DHCP relay on ISR4321 for VLAN 10/20
+30,File Server,Static,192.168.30.4,255.255.255.224,192.168.30.1,
+30,Internal Web Server,Static,192.168.30.5,255.255.255.224,192.168.30.1,
+30,Database Server,Static,192.168.30.6,255.255.255.224,192.168.30.1,
+40,Admin Workstation,Static,192.168.40.2,255.255.255.240,192.168.40.1,
+40,Managed Switch (management),Static,192.168.40.3,255.255.255.240,192.168.40.1,
+20,Access Point,Not documented,Not verified,N/A,N/A,Access VLAN 20; no separate management IP verified
+50,DMZ reverse proxy placeholder,Static,192.168.50.2,255.255.255.240,192.168.50.1,Nginx not implemented
+50,DMZ web server placeholder,Static,192.168.50.3,255.255.255.240,192.168.50.1,Apache / host firewall not implemented
+60,Monitoring server,Static,192.168.60.2,255.255.255.240,192.168.60.1,Syslog service tested; Splunk not installed
+60,IDS placeholder,Static,192.168.60.3,255.255.255.240,192.168.60.1,Suricata not installed; SPAN deferred
+10,ISR4321 gateway,Static,192.168.10.1,255.255.255.128,N/A,
+20,ISR4321 gateway,Static,192.168.20.1,255.255.255.192,N/A,
+30,ISR4321 gateway,Static,192.168.30.1,255.255.255.224,N/A,
+40,ISR4321 gateway,Static,192.168.40.1,255.255.255.240,N/A,
+50,ISR4321 gateway,Static,192.168.50.1,255.255.255.240,N/A,
+60,ISR4321 gateway,Static,192.168.60.1,255.255.255.240,N/A,
+WAN,External network,Not implemented,N/A,N/A,N/A,No WAN/default route
+50,DMZ Switch,No management IP,N/A,N/A,N/A,Layer 2 only

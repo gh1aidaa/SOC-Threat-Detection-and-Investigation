@@ -1,0 +1,8 @@
+VLAN ID,VLAN name,Location / device,Purpose
+10,Employees,Managed Switch / ISR4321,Employee endpoints
+20,Guest Wi-Fi,AP / Managed Switch / ISR4321,Guest access VLAN 20
+30,Internal Servers,Managed Switch / ISR4321,Internal services
+40,Management,Managed Switch / ISR4321,Administration
+50,DMZ,DMZ Switch / ISR4321,Dedicated untagged link
+60,Security Monitoring,Managed Switch / ISR4321,Syslog and IDS placeholder
+999,Unused Native,Managed Switch / ISR4321 trunk,Native/unused; no IP
